@@ -3,12 +3,8 @@
 The goal of this project is to add aesd-char-driver configuration parameters through sysfs. To do so, the base code will be the latest developed code from assignment 9. In addtion, this code will be run in a Raspberry Pi 3 Model B+.
 
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
+graph LR
+  "Base Code from Assignment 9" --> "Raspberry Pi 3 Model B+"
 
 # Target Build System
 
