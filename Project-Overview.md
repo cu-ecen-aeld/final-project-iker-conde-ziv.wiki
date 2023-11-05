@@ -1,6 +1,6 @@
 # Overview
 
-The goal of this project is to add aesd-char-driver configuration parameters through sysfs. To do so, the base code will be the latest developed code from assignment 9. In addtion, this code will be run in a Raspberry Pi 3 Model B+. It will be an individual developed project.
+The goal of this project is to add aesd-char-driver configuration parameters through sysfs. To do so, the base code will be the latest developed code from assignment 9. In addition, this code will be run in a Raspberry Pi 3 Model B+. It will be an individual developed project.
 
 ```mermaid
 graph TD;
@@ -11,11 +11,11 @@ graph TD;
 
 # Target Build System
 
-Builroot will be used as target build system.
+Buildroot will be used as target build system.
 
 # Hardware Platform
 
-Raspberry Pi 3 Model B+. I will get one by myself.
+Raspberry Pi 3 Model B+ (I will provide it myself).
 
 # Open Source Projects Used
 
@@ -27,7 +27,7 @@ I plan to use all the development done by now. I will base my new development in
 
 # New Content
 
-The new content will be related with adapting the build system to the new hardware board Raspberry Pi.
+The new content will be related with adapting the build system to the new hardware board Raspberry Pi. In addition to this, a new paremeter to configure aesd-char-driver will be implemented. This parameter will be able to configure the size of the circular buffer array.
 
 # Shared Material
 
