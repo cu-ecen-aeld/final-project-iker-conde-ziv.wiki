@@ -11,15 +11,15 @@ graph TD;
 
 # Target Build System
 
-Builroot will be used as target build system
+Builroot will be used as target build system.
 
 # Hardware Platform
 
-Raspberry Pi 3 Model B+. I will get one by myself
+Raspberry Pi 3 Model B+. I will get one by myself.
 
 # Open Source Projects Used
 
-No open source projects will be used
+No open source projects will be used.
 
 # Previously Discussed Content
 
@@ -27,11 +27,11 @@ I plan to use all the development done by now. I will base my new development in
 
 # New Content
 
-The new content will be related with adapting the build system to the new hardware board Raspberry Pi
+The new content will be related with adapting the build system to the new hardware board Raspberry Pi.
 
 # Shared Material
 
-N/A
+N/A.
 
 # Source Code Organization
 
