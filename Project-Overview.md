@@ -11,7 +11,7 @@ graph TD;
 
 # Target Build System
 
-**TBD:** Mention whether you plan to use buildroot or Yocto.
+Builroot will be used as target build system
 
 # Hardware Platform
 
@@ -21,35 +21,26 @@ graph TD;
 
 # Open Source Projects Used
 
-**TBD:** Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+No open source projects will be used
 
 # Previously Discussed Content
 
-**TBD:** Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar components either partially or completely.
+I plan to use all the development done by now. I will base my new development in the previously lectures about sysfs and kernel modules.
 
 # New Content
 
-**TBD:** Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+The new content will be related with adapting the build system to the new hardware board Raspberry Pi
 
 # Shared Material
 
-**TBD:** Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+N/A
 
 # Source Code Organization
 
 **TBD:** Modify the content below:
 
-- Buildroot or Yocto Repository will be hosted at [TBD]
-- ApplicationX code will be hosted in a repository at [TBD]
-- We request X additional repositories for application Y and Z.
-
-# Group Overview
-
-**TBD:** Fill in this section for group projects, delete it for individual projects.
-
-## Team Project Members
-
-**TBD:** List members. List high-level roles in the project for each member.
+- Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-iker-conde-ziv
+- Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/assignments-3-and-later-iker-conde-ziv
 
 # Schedule Page
 
