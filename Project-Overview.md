@@ -4,8 +4,7 @@ The goal of this project is to add aesd-char-driver configuration parameters thr
 
 ```mermaid
 graph TD;
-    Base Code from Assignment 9-->Driver configuration parameter through sysfs;
-    Driver configuration parameter through sysfs-->Raspberry Pi 3 Model B+;
+    A[Base Code from Assignment 9]-->B[Driver configuration parameter through sysfs];
 ```
 
 # Target Build System
