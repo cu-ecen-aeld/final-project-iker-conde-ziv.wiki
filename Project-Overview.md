@@ -40,4 +40,4 @@ N/A.
 
 # Schedule Page
 
-**TBD:** Include a link to the shared schedule wiki page below.
+Link to the shared schedule wiki page: https://github.com/users/iker-conde-ziv/projects/2
