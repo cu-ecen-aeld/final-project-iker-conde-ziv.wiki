@@ -40,4 +40,4 @@ N/A.
 
 # Schedule Page
 
-Link to the shared schedule wiki page: https://github.com/users/iker-conde-ziv/projects/2
+Link to the schedule wiki page: https://github.com/users/iker-conde-ziv/projects/2
