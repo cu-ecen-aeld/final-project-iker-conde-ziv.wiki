@@ -1,6 +1,10 @@
 # Overview
 
-**TBD:** Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
+The goal of this project is to add aesd-char-driver configuration parameters through sysfs. To do so, the base code will be the latest developed code from assignment 9. In addtion, this code will be run in a Raspberry Pi 3 Model B+.
+
+[Raspberry Pi 3 Model B+]
+[Base Code from Assignment 9]
+[Raspberry Pi 3 Model B+] --> [Base Code from Assignment 9]
 
 # Target Build System
 
