@@ -38,6 +38,10 @@ N/A.
 - Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-iker-conde-ziv
 - Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/assignments-3-and-later-iker-conde-ziv
 
+# Team members
+
+This project will be developed just by myself.
+
 # Schedule Page
 
 Link to the schedule wiki page: https://github.com/users/iker-conde-ziv/projects/2
