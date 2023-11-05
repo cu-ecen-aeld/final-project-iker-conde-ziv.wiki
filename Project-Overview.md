@@ -37,8 +37,6 @@ N/A
 
 # Source Code Organization
 
-**TBD:** Modify the content below:
-
 - Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-iker-conde-ziv
 - Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/assignments-3-and-later-iker-conde-ziv
 
