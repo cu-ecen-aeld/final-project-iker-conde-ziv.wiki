@@ -4,7 +4,7 @@ The goal of this project is to add aesd-char-driver configuration parameters thr
 
 ```mermaid
 graph TD;
-  A[Base Code from Assignment 9] --> B[Raspberry Pi 3 Model B+]
+  A[Base Code from Assignment 9]-->B[Raspberry Pi 3 Model B+]
 
 # Target Build System
 
