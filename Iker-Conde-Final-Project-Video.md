@@ -8,6 +8,7 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
+* Final project development setup
 * Final project test setup
 * Final project test execution
 
