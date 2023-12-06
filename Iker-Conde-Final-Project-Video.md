@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project 
+This page provides an overview of Iker Conde's contribution to the AESD Final Project 
 
 # Video Outline
 
@@ -8,20 +8,17 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Final project test setup
+* Final project test execution
 
 # Challenges
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
-* ...
+* Compiling buildroot for RPi
+* Writing dynamic memory management code for kernel module
 
 # Lessons Learned
 The most important topics I learned from this project were:
 
-* Lesson 1
-* Lesson 2
-* ...
+* How to use Git
+* How to work with kernel parameters and dynamic memory management
