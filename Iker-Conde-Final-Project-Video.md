@@ -4,7 +4,7 @@ This page provides an overview of Iker Conde's contribution to the AESD Final Pr
 
 # Video Outline
 
-See <TODO: insert link to video>
+See [final project demo video](https://drive.google.com/file/d/1awKjd3ntmwAP2PjDNxTKWxwNeK7OYuVZ/view?usp=sharing)
 
 The video demonstrates:
 
